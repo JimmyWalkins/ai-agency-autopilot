@@ -1,0 +1,4 @@
+name,email,phone,company,industry,consent_sms,consent_email
+John Doe,john@example.com,+15551234567,Doe Plumbing,plumbing,false,true
+Jane Smith,jane@localcafe.com,+15559876543,Local Cafe,restaurant,true,true
+Bob Johnson,bob@hvacpro.com,+15551112222,Pro HVAC,hvac,false,true

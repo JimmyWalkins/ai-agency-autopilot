@@ -1,0 +1,15 @@
+openai
+twilio
+sendgrid
+requests
+fastapi
+uvicorn
+python-dotenv
+pillow
+jinja2
+sqlalchemy
+pydantic
+vercel-sdk  # or use requests to Vercel API
+google-ads  # for Google Ads API
+facebook-business  # for Meta
+# Add more as needed
